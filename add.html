@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Add Expense</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h2>Expense Tracker</h2>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="add.html">Add Expense</a>
+    <a href="report.html">Reports</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h2>Add Expense</h2>
+  <form>
+    <label>Date</label>
+    <input type="date" required>
+
+    <label>Category</label>
+    <select required>
+      <option>Food</option>
+      <option>Travel</option>
+      <option>Shopping</option>
+    </select>
+
+    <label>Amount</label>
+    <input type="number" required>
+
+    <button type="submit">Save</button>
+  </form>
+</div>
+</body>
+</html>
